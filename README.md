@@ -77,26 +77,6 @@ An end-to-end data science project aimed at improving the yield and quality of s
 - 🌦️ Better planning via weather-linked insights
 
 ---
-
-sugar-mill-yield-analysis/
-├── data/
-│ ├── mill_yield_data.csv
-│ ├── sugarcane_quality.csv
-│ ├── weather_data.csv
-├── notebooks/
-│ ├── 01_data_cleaning.ipynb
-│ ├── 02_eda.ipynb
-│ └── 03_modeling.ipynb
-├── models/
-│ └── random_forest_model.pkl
-├── src/
-│ ├── utils.py
-│ └── preprocessing.py
-├── README.md
-├── requirements.txt
-└── .gitignore
-
-
 ---
 
 ## 📌 Future Improvements
@@ -107,6 +87,19 @@ sugar-mill-yield-analysis/
 - ⚙️ Connect to live data sources for real-time predictions
 
 ---
+
+---
+
+## 📎 Resources
+
+📊 Power BI Dashboard:
+![Dashboard Screenshot](Sugar_mill_yeild_and_quality1.jpeg)
+
+![Dashboard Screenshot](Sugar_mill_yeild_and_quality2.jpeg)
+
+
+---
+
 
 ## 🙌 Acknowledgements
 
